@@ -21,14 +21,15 @@ Below is a example of primitive operators table used in KLM model. The time or a
 | R | System Response Time | ? |
 
 
-Example:
+## Example:
+
 Task: insert "not" between "is" and "normal".
 ```
 It is normal
 ```
 User's operations: 
 ```
-M H P K ~~M~~ H K K K
+M H P K M H K K K
 ```
 The First "M" is necessary for all users. "H P K" is very common combinations. The Second "M" might not need to be considered because user already know what to do. We can add the time for each operations together as the prediction of time user spent on the task.
 
