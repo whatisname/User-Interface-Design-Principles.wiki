@@ -1,0 +1,32 @@
+# Design Models
+1. Predictive Model
+2. Descriptive Model
+3. Structural Model - Use to decide how to organize UI elements.
+
+# KLM Model(Keystroke Level Model)
+Provides a numerical prediction of user performance. All user's behaviors can be break down into basic physical actions like mouse move, click, typing, etc. Beside that, mental efforts that user make also needs to be considered into the evaluation.
+
+This model is commonly used to predict the use's interaction performance during prototyping phase when you cannot measure the actually interactive time. It can serve as a proxy of user when you have no real user testers.
+
+## Primitive Operators
+
+| symbol | meaning | average time taken | 
+| ----------- | ----------- | ----------- |
+| K | Key Pressing/Clicking | 0.35s |
+| P | Pointing (move cursor) | 1.1s |
+| H | Homing (move hand to mouse, move hand from mouse to key) | 0.4 |
+| M | Mental Preparation | 1.35 |
+| R | System Response Time | ? |
+
+
+Example:
+Task: insert "not" between "is" and "normal".
+```
+It is normal
+```
+User's operations: 
+
+M H P K M H K K K
+
+The First "M" is necessary for all users. "H P K" is very common combinations. The Second "M" might not need to be considered because user already know what to do.
+
