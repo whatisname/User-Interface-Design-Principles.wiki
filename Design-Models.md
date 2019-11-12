@@ -10,6 +10,8 @@ This model is commonly used to predict the use's interaction performance during 
 
 ## Primitive Operators
 
+Below is a example of primitive operators table used in KLM model. The time or actions can vary from different system.
+
 | symbol | meaning | average time taken | 
 | ----------- | ----------- | ----------- |
 | K | Key Pressing/Clicking | 0.35s |
@@ -25,8 +27,16 @@ Task: insert "not" between "is" and "normal".
 It is normal
 ```
 User's operations: 
+```
+M H P K ~~M~~ H K K K
+```
+The First "M" is necessary for all users. "H P K" is very common combinations. The Second "M" might not need to be considered because user already know what to do. We can add the time for each operations together as the prediction of time user spent on the task.
 
-M H P K M H K K K
+```
+Total time = 1.35 + 0.4 + 1.1 + 0.35 + 0.4 + 0.35 * 3 = 4.65s
+```
 
-The First "M" is necessary for all users. "H P K" is very common combinations. The Second "M" might not need to be considered because user already know what to do.
+Cons:
+- Does not consider user's learning time when first time using it.
+- Does not consider recall time that user use to recall the actions.
 
