@@ -21,7 +21,7 @@ Below is a example of primitive operators table used in KLM model. The time or a
 | R | System Response Time | ? |
 
 
-## Example:
+## Example 1: text editing
 
 Task: insert "not" between "is" and "normal".
 ```
@@ -37,7 +37,7 @@ The First "M" is necessary for all users. "H P K" is very common combinations. T
 Total time = 1.35 + 0.4 + 1.1 + 0.35 + 0.4 + 0.35 * 3 = 4.65s
 ```
 
-Cons:
+## Cons
 - Does not consider user's learning time when first time using it.
 - Does not consider recall time that user use to recall the actions.
 
