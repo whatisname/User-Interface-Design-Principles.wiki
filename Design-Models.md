@@ -52,6 +52,10 @@ Is is originally used to investigate the state of device (for example, mouse).
 | State Transition | -- |
 | Events | triggered by user actions or system internal actions |
 
+State transition network shoes the interaction between the user and the user interface. it helps some of the subsequent activities:
+- Write correct code to handle events in different state.
+- Determine when to enable or disable certain elements or operations.
+- Determine what the user sees at certain state of the product.
+
 ## Example: timer
 Picture
-
