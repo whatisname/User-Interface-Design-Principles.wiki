@@ -41,3 +41,17 @@ Total time = 1.35 + 0.4 + 1.1 + 0.35 + 0.4 + 0.35 * 3 = 4.65s
 - Does not consider user's learning time when first time using it.
 - Does not consider recall time that user use to recall the actions.
 
+# State Transition Network and state Transition Diagram
+Is is originally used to investigate the state of device (for example, mouse).
+- Visual Design
+- Interaction Design - what user need to do and how system respond
+
+| concept | -- |
+| -- | -- | 
+| State | -- |
+| State Transition | -- |
+| Events | triggered by user actions or system internal actions |
+
+## Example: timer
+Picture
+
