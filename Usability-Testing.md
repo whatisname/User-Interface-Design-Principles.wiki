@@ -35,5 +35,16 @@
 - Analysis
 - Critique
 
+# Questions to Ask
 When to perform evaluation? Early, middle, late?
+
 What to achieve? Concerns and goals, tasks and scenarios, measurements.
+
+Which technique to use?
+
+Who are involved and where to do? Controlled environment (lab)? 
+
+## Techniques
+
+
+
