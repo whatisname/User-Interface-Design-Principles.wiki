@@ -1,0 +1,39 @@
+# Usability Aspects
+
+- **Learnability**. Is it easy to learn.
+- **Efficiency**. How long does user take to finish a task.
+- **User retention over time**.
+  - **Memorability**.
+- **Error rate**. How many mistake user make to finish a task.
+  - **Error frequency and severity**. How often user make mistake. Whether the mistake is reversible. 
+- **Subjective satisfaction**. 
+
+# ISO Usability Standard 1994
+- Efficiency
+- 
+- Satisfaction
+
+# Why Testing Usability
+- What you think users do ≠ what users actually do. Developers' intuitions are not always correct. 
+- Users are different.
+- Impossible to predict from appearance. 
+- Prevent change in later phase. The later the changes happen, the more expensive the costs are.
+
+# Common Usability Problems Reported by IBM Usability Experts
+- Ambiguous menus and icons
+- Single-direction movement through a system
+- lack of white space
+- annoying distraction
+- unclear step sequences
+- input and direct manipulation limits
+- More steps to manage the interface than to perform tasks
+- Lack of system anticipation and intelligence
+- ...
+
+# Common Activities in the process
+- Capture
+- Analysis
+- Critique
+
+When to perform evaluation? Early, middle, late?
+What to achieve? Concerns and goals, tasks and scenarios, measurements.
