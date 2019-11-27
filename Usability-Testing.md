@@ -82,6 +82,7 @@ It can identify tasks and task sequences that the user performs. Basic usability
 - number of error actions
 - usage of functions
 - ...
+
 language independent approach.
 
 
